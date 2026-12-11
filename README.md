@@ -149,3 +149,7 @@ The skills are markdown — easy to contribute to.
 ## License
 
 MIT — use freely, attribution appreciated but not required.
+
+## Example
+
+[Walk through a fictional project-memory workflow](examples/shared-memory.md).
